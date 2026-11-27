@@ -1,0 +1,6 @@
+[
+ {"item_id":"REV-20261101-E001","decision":"certify","by":"tunde.bello@example.com","on":"2026-11-05","comment":"Platform lead, break-glass duty"},
+ {"item_id":"REV-20261101-E002","decision":"modify","by":"devex@example.com","on":"2026-11-08","comment":"Scope down to deploy-only role"},
+ {"item_id":"REV-20261101-E006","decision":"certify","by":"seun.adeyemi@example.com","on":"2026-11-09","comment":"self-approval attempt"},
+ {"item_id":"REV-20261101-E008","decision":"revoke","by":"tunde.bello@example.com","on":"2026-11-12","comment":"Moved teams"}
+]

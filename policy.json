@@ -1,0 +1,13 @@
+{
+  "stale_days": 90,
+  "dormant_days": 180,
+  "weights": {"privileged": 35, "broad_scope": 20, "external": 20, "privileged_service": 10,
+              "never_used": 25, "dormant": 25, "stale": 10, "orphaned": 20},
+  "thresholds": {"high": 60, "medium": 30},
+  "cadence_days": {"high": 90, "medium": 180, "low": 365},
+  "sla_days": 14,
+  "escalate_after_days": 7,
+  "auto_revoke_high_after_days": 21,
+  "fallback_reviewer": "cloud-security@example.com",
+  "escalation_contact": "ciso-office@example.com"
+}
